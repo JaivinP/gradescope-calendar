@@ -209,6 +209,20 @@ assignments = {
       "dueDate": "2026-12-02T23:59:00",
       "link": "https://www.gradescope.com/courses/1408211/assignments/9101067/submissions/453349630",
       "submitted": true
+    },
+    {
+      "title": "Week 10 Discussion Group Check-In",
+      "course": "26F-COM SCI-180-LEC-2",
+      "dueDate": "2026-12-04T23:59:00",
+      "link": "https://www.gradescope.com/courses/1408211",
+      "submitted": false
+    },
+    {
+      "title": "Week 10 Discussion Individual Work",
+      "course": "26F-COM SCI-180-LEC-2",
+      "dueDate": "2026-12-04T23:59:00",
+      "link": "https://www.gradescope.com/courses/1408211",
+      "submitted": false
     }
   ],
   "26F-COM SCI-35L-LEC-1": [
@@ -307,8 +321,8 @@ assignments = {
       "title": "Weekly Project Report 6",
       "course": "26F-COM SCI-35L-LEC-1",
       "dueDate": "2026-12-04T23:59:00",
-      "link": "https://www.gradescope.com/courses/1410809/assignments/8920546/submissions/new",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1410809/assignments/8920546/submissions/453573302",
+      "submitted": true
     },
     {
       "title": "Worksheet 4",
@@ -363,8 +377,8 @@ assignments = {
       "title": "Project Presentation [Group Submission]",
       "course": "26F-COM SCI-35L-LEC-1",
       "dueDate": "2026-12-04T10:00:00",
-      "link": "https://www.gradescope.com/courses/1410809",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1410809/assignments/9115861/submissions/453566872",
+      "submitted": true
     },
     {
       "title": "Project Repo Submission [Group Submission]",
