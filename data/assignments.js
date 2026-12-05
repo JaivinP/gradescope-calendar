@@ -186,8 +186,8 @@ assignments = {
       "title": "PS8",
       "course": "26F-COM SCI-180-LEC-2",
       "dueDate": "2026-12-04T23:59:00",
-      "link": "https://www.gradescope.com/courses/1408211",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1408211/assignments/9090447/submissions/453893809",
+      "submitted": true
     },
     {
       "title": "Week 8 Discussion Group Check-In",
@@ -214,8 +214,8 @@ assignments = {
       "title": "Week 10 Discussion Group Check-In",
       "course": "26F-COM SCI-180-LEC-2",
       "dueDate": "2026-12-04T23:59:00",
-      "link": "https://www.gradescope.com/courses/1408211",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1408211/assignments/9157489/submissions/453984593",
+      "submitted": true
     },
     {
       "title": "Week 10 Discussion Individual Work",
