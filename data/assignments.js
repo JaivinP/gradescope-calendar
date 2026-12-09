@@ -568,8 +568,8 @@ assignments = {
       "title": "Homework 25",
       "course": "26F-MATH-33A-LEC-1",
       "dueDate": "2026-12-09T09:00:00",
-      "link": "https://www.gradescope.com/courses/1410864",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1410864/assignments/8715756/submissions/455096393",
+      "submitted": true
     }
   ]
 };
